@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Rivera | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Alex<span>.</span></div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                &#9776;
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Alex Rivera</span></h1>
+            <p class="subtitle">Front-End Developer & UI Designer building clean, accessible web experiences.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I am a passionate developer focused on crafting responsive, user-friendly websites and applications. With a strong foundation in modern web standards, I enjoy turning complex problems into simple, intuitive designs.</p>
+                    <p>When I'm not coding, you can find me exploring open-source tools, sketching UI wireframes, or learning new programming languages.</p>
+                </div>
+                <div class="skills-box">
+                    <h3>Core Skills</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3 / Flexbox / Grid</span>
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">UI/UX Principles</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image placeholder-1"></div>
+                    <div class="project-info">
+                        <h3>TaskFlow Manager</h3>
+                        <p>A clean productivity web app featuring local storage persistence, category filtering, and dark mode support.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank">Live Demo &rarr;</a>
+                            <a href="#" target="_blank">Source Code &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image placeholder-2"></div>
+                    <div class="project-info">
+                        <h3>WeatherPulse Dashboard</h3>
+                        <p>Real-time weather forecasting interface utilizing REST APIs to display 5-day forecasts and air quality metrics.</p>
+                        <div class="project-tags">
+                            <span>API Integration</span>
+                            <span>CSS Grid</span>
+                            <span>JS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank">Live Demo &rarr;</a>
+                            <a href="#" target="_blank">Source Code &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-image placeholder-3"></div>
+                    <div class="project-info">
+                        <h3>Studio Minimalist Landing</h3>
+                        <p>A high-converting responsive landing page designed for a creative agency with smooth scroll animations.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>UI Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank">Live Demo &rarr;</a>
+                            <a href="#" target="_blank">Source Code &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container contact-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">Have a project in mind or just want to say hello? Fill out the form below and I'll get back to you soon.</p>
+            
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn submit-btn">Send Message</button>
+                <p id="form-status" class="form-status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> Alex Rivera. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
